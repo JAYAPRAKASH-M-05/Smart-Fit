@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./images/Logo_icon.png" type="images/png">
+    <title>Smart Fit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="left-nav">
+            <a href="index.html" class="home-btn">Home</a>
+            <h1 class="logo">Smart Fit</h1>
+        </div>
+        <div class="right-nav">
+            <div class="select-box">
+                <div class="select-heading"><span>Biceps & Triceps</span> <img src="images/arrow.svg" alt="img"></div>
+                <div class="options">
+                    <a href="workout.html"><div class="option">All Workout</div></a>
+                    <a href="back.html"><div class="option">Back Workout</div></a>
+                    <a href="chest.html"><div class="option">Chest Workout</div></a>
+                    <a href="biceps-triceps.html"><div class="option">Biceps & Triceps</div></a>
+                    <a href="shoulder.html"><div class="option">Shoulder</div></a>
+                    <a href="leg.html"><div class="option">Leg Workout</div></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <div class="workout-heading">
+            <h1>Biceps & Triceps Workouts</h1>
+        </div>
+        
+        <div class="exercise-container">
+            <div class="exercise-card">
+                <img src="images/biceps1.gif" alt="Barbell Curl">
+            <div class="exercise-info">
+                <h3>Barbell Curl</h3>
+                <p><strong>Instructions:</strong> Stand holding a barbell with an underhand grip, arms extended. Curl the bar up while keeping elbows close, then lower slowly.</p>
+                <p><strong>Sets/Reps:</strong> 3-4 sets of 8-12 reps</p>
+                <button class="voice-instruction-btn" data-exercise="barbell curl">Hear Voice Instructions</button>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <img src="images/biceps2.gif" alt="Machine Culr">
+            <div class="exercise-info">
+                <h3>Machine Curl</h3>
+                <p><strong>Instructions:</strong> Sit at the curl machine, grip the handles with palms up. Curl the weight up by bending elbows, then control the descent.</p>
+                <p><strong>Sets/Reps:</strong> 3 sets of 10-12 reps</p>
+                <button class="voice-instruction-btn" data-exercise="machine curl">Hear Voice Instructions</button>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <img src="images/biceps3.gif" alt="Hammer Curl">
+            <div class="exercise-info">
+                <h3>Hammer Curl</h3>
+                <p><strong>Instructions:</strong> Hold dumbbells with palms facing inward (neutral grip). Curl the weights up without rotating wrists, then lower slowly.</p>
+                <p><strong>Sets/Reps:</strong> 3 sets of 10-12 reps</p>
+                <button class="voice-instruction-btn" data-exercise="hammer curl">Hear Voice Instructions</button>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <img src="images/triceps1.gif" alt="Dips">
+            <div class="exercise-info">
+                <h3>Dips</h3>
+                <p><strong>Instructions:</strong> Grip parallel bars, lower your body by bending elbows to 90 degrees. Push back up using triceps and chest strength.</p>
+                <p><strong>Sets/Reps:</strong> 3 sets of 10-12 reps</p>
+                <button class="voice-instruction-btn" data-exercise="dips">Hear Voice Instructions</button>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <img src="images/triceps2.gif" alt="barbell triceps extension">
+            <div class="exercise-info">
+                <h3>Barbell Triceps Extension</h3>
+                <p><strong>Instructions:</strong> Hold a barbell overhead with hands close together. Lower it behind your head by bending elbows, then extend back up.</p>
+                <p><strong>Sets/Reps:</strong> 3 sets of 10-12 reps</p>
+                <button class="voice-instruction-btn" data-exercise="barbell triceps extension">Hear Voice Instructions</button>
+            </div>
+        </div>
+    </main>
+    <div class="virtual-assistant">
+        <img src="images/ai.png" alt="img" width="120px">
+    </div>
+
+<div class="speak-page">
+    <button class="back-btn"><a href="biceps-triceps.html">&larr; Back</a></button>
+    <img src="images/ai.png" alt="img" width="200px">
+    <h1>Speak Now</h1>
+    <div class="listening-indicator">
+        <div class="listening-dot"></div>
+        <div class="listening-dot"></div>
+        <div class="listening-dot"></div>
+    </div>
+    <p class="voice-feedback">Listening...</p>
+    <img src="images/voice.gif" alt="img" width="200px" id="voice">
+</div>
+  <script src="script.js"></script>  
+</body>
+</html>

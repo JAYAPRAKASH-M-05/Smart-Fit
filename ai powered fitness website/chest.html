@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./images/Logo_icon.png" type="images/png">
+    <title>Smart Fit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="left-nav">
+            <a href="index.html" class="home-btn">Home</a>
+            <h1 class="logo">Smart Fit</h1>
+        </div>
+        <div class="right-nav">
+            <div class="select-box">
+                <div class="select-heading"><span>Chest Workout</span> <img src="images/arrow.svg" alt="img"></div>
+                <div class="options">
+                    <a href="workout.html"><div class="option">All Workout</div></a>
+                    <a href="back.html"><div class="option">Back Workout</div></a>
+                    <a href="chest.html"><div class="option">Chest Workout</div></a>
+                    <a href="biceps-triceps.html"><div class="option">Biceps & Triceps</div></a>
+                    <a href="shoulder.html"><div class="option">Shoulder</div></a>
+                    <a href="leg.html"><div class="option">Leg Workout</div></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <div class="workout-heading">
+            <h1>Chest Workouts</h1>
+        </div>
+        
+        <div class="exercise-container">
+            <div class="exercise-card">
+                <img src="images/chest1.gif" alt="Incline Dumbbell fly">
+            <div class="exercise-info">
+                <h3>Incline Dumbbell Fly</h3>
+                <p><strong>Instructions:</strong> Lie on an incline bench (30-45 degrees) with dumbbells held above your chest, palms facing each other. Lower the weights out to the sides in a wide arc, keeping a slight bend in elbows. Bring them back up in a controlled motion, squeezing your chest at the top.</p>
+                <p><strong>Sets/Reps:</strong> 3-4 sets of 8-12 reps</p>
+                <button class="voice-instruction-btn" data-exercise="incline dumbbell fly">Hear Voice Instructions</button>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <img src="images/chest2.gif" alt="Incline Barbell Press">
+            <div class="exercise-info">
+                <h3>Incline Barbell Press</h3>
+                <p><strong>Instructions:</strong> Lie on an incline bench (30-45 degrees), grip the barbell slightly wider than shoulder-width. Lower it to your upper chest, then press upward until arms are fully extended. Keep your back and glutes firmly on the bench.</p>
+                <p><strong>Sets/Reps:</strong> 3 sets of 10-12 reps</p>
+                <button class="voice-instruction-btn" data-exercise="incline barbell press">Hear Voice Instructions</button>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <img src="images/chest3.gif" alt="Diamond Push Ups">
+            <div class="exercise-info">
+                <h3>Diamond Push Ups</h3>
+                <p><strong>Instructions:</strong> Start in a high plank position with hands close together, thumbs and index fingers forming a diamond shape. Lower your chest toward your hands, keeping elbows close to your body, then push back up.</p>
+                <p><strong>Sets/Reps:</strong> 3 sets of 10-12 reps</p>
+                <button class="voice-instruction-btn" data-exercise="diamond push ups">Hear Voice Instructions</button>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <img src="images/chest4.gif" alt="ButterFly">
+            <div class="exercise-info">
+                <h3>ButterFly</h3>
+                <p><strong>Instructions:</strong> Sit on the pec-deck machine with back flat against the pad. Grip the handles with elbows slightly bent. Bring your arms together in front of you, squeezing your chest, then slowly return to the starting position with control.</p>
+                <p><strong>Sets/Reps:</strong> 3 sets of 10-12 reps</p>
+                <button class="voice-instruction-btn" data-exercise="butterfly">Hear Voice Instructions</button>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <img src="images/chest5.gif" alt="Incline Machine Press">
+            <div class="exercise-info">
+                <h3>Incline Machine Press</h3>
+                <p><strong>Instructions:</strong> Adjust the seat of the incline press machine to a 30-45 degree angle. Grip the handles at chest level, push upward until arms are extended (without locking elbows), then lower slowly.</p>
+                <p><strong>Sets/Reps:</strong> 3 sets of 10-12 reps</p>
+                <button class="voice-instruction-btn" data-exercise="incline machine press">Hear Voice Instructions</button>
+            </div>
+        </div>
+    </main>
+
+    <div class="virtual-assistant">
+        <img src="images/ai.png" alt="img" width="120px">
+    </div>
+
+<!-- Update speak-page div in all HTML files -->
+<div class="speak-page">
+    <button class="back-btn"><a href="chest.html">&larr; Back</a></button>
+    <img src="images/ai.png" alt="img" width="200px">
+    <h1>Speak Now</h1>
+    <div class="listening-indicator">
+        <div class="listening-dot"></div>
+        <div class="listening-dot"></div>
+        <div class="listening-dot"></div>
+    </div>
+    <p class="voice-feedback">Listening...</p>
+    <img src="images/voice.gif" alt="img" width="200px" id="voice">
+</div>
+
+  <script src="script.js"></script>  
+</body>
+</html>
